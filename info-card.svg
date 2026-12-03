@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="560" viewBox="0 0 520 560" role="img" aria-label="Neofetch developer information card for P. Hassanul Rikash">
+  <defs>
+    <clipPath id="cardClip"><rect x="1" y="1" width="518" height="558" rx="10"/></clipPath>
+  </defs>
+  <style>
+    .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1.2; }
+    .titlebar { fill: #161b22; }
+    .title-text { fill: #8b949e; font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace; font-size: 11px; }
+    .line { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace; font-size: 10.4px; white-space: pre; opacity: 0; animation: fadeSlide 0.28s ease-out forwards; }
+    .prompt-user { fill: #3fb950; font-weight: 600; }
+    .cmd { fill: #e6edf3; }
+    .muted { fill: #6e7681; }
+    .section { fill: #58a6ff; font-weight: 700; }
+    .key { fill: #7ee787; font-weight: 600; }
+    .sep { fill: #6e7681; }
+    .proj-title { fill: #d2a8ff; font-weight: 600; }
+    .bullet { fill: #79c0ff; }
+    .val { fill: #c9d1d9; }
+    .footer-text { fill: #6e7681; font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace; font-size: 10px; opacity: 0; animation: fadeSlide 0.3s ease-out forwards; }
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(3px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+  <rect class="bg" x="1" y="1" width="518" height="558" rx="10"/>
+  <g clip-path="url(#cardClip)">
+    <rect class="titlebar" x="1" y="1" width="518" height="34"/>
+    <line x1="1" y1="34" x2="519" y2="34" stroke="#30363d" stroke-width="1"/>
+    <circle cx="18" cy="18" r="5" fill="#ff5f56"/>
+    <circle cx="34" cy="18" r="5" fill="#ffbd2e"/>
+    <circle cx="50" cy="18" r="5" fill="#27c93f"/>
+    <text class="title-text" x="260.0" y="22" text-anchor="middle">rikash@github: ~/neofetch</text>
+    <g id="neofetch-body">
+      <text class="line" x="18" y="54.0" xml:space="preserve" style="animation-delay:0.050s"><tspan class="prompt-user">rikash@github</tspan><tspan class="muted"> ~ $ </tspan><tspan class="cmd">neofetch --developer</tspan></text>
+      <text class="line" x="18" y="70.8" xml:space="preserve" style="animation-delay:0.095s"><tspan class="section">[IDENTITY]</tspan></text>
+      <text class="line" x="18" y="83.6" xml:space="preserve" style="animation-delay:0.140s"><tspan class="key">NAME      </tspan><tspan class="sep"> : </tspan><tspan class="val">P. Hassanul Rikash</tspan></text>
+      <text class="line" x="18" y="96.4" xml:space="preserve" style="animation-delay:0.185s"><tspan class="key">USERNAME  </tspan><tspan class="sep"> : </tspan><tspan class="val">RIKASH04</tspan></text>
+      <text class="line" x="18" y="109.2" xml:space="preserve" style="animation-delay:0.230s"><tspan class="key">ROLE      </tspan><tspan class="sep"> : </tspan><tspan class="val">AI &amp; Full Stack Developer</tspan></text>
+      <text class="line" x="18" y="122.0" xml:space="preserve" style="animation-delay:0.275s"><tspan class="key">EDUCATION </tspan><tspan class="sep"> : </tspan><tspan class="val">Computer Science Engineering</tspan></text>
+      <text class="line" x="18" y="134.8" xml:space="preserve" style="animation-delay:0.320s"><tspan class="key">LOCATION  </tspan><tspan class="sep"> : </tspan><tspan class="val">India</tspan></text>
+      <text class="line" x="18" y="153.6" xml:space="preserve" style="animation-delay:0.365s"><tspan class="section">[TECH STACK]</tspan></text>
+      <text class="line" x="18" y="166.4" xml:space="preserve" style="animation-delay:0.410s"><tspan class="key">FRONTEND  </tspan><tspan class="sep"> : </tspan><tspan class="val">React, Next.js, TypeScript</tspan></text>
+      <text class="line" x="18" y="179.2" xml:space="preserve" style="animation-delay:0.455s"><tspan class="key">BACKEND   </tspan><tspan class="sep"> : </tspan><tspan class="val">Supabase, PostgreSQL, FastAPI</tspan></text>
+      <text class="line" x="18" y="192.0" xml:space="preserve" style="animation-delay:0.500s"><tspan class="key">LANGUAGES </tspan><tspan class="sep"> : </tspan><tspan class="val">JavaScript, Python</tspan></text>
+      <text class="line" x="18" y="204.8" xml:space="preserve" style="animation-delay:0.545s"><tspan class="key">TOOLS     </tspan><tspan class="sep"> : </tspan><tspan class="val">Git, GitHub, Vercel, Netlify</tspan></text>
+      <text class="line" x="18" y="223.6" xml:space="preserve" style="animation-delay:0.590s"><tspan class="section">[PROJECTS]</tspan></text>
+      <text class="line" x="18" y="236.4" xml:space="preserve" style="animation-delay:0.635s"><tspan class="proj-title">1. KrishiMitra</tspan></text>
+      <text class="line" x="18" y="249.2" xml:space="preserve" style="animation-delay:0.680s"><tspan class="bullet">  - </tspan><tspan class="val">AI-powered multilingual agriculture assistant.</tspan></text>
+      <text class="line" x="18" y="262.0" xml:space="preserve" style="animation-delay:0.725s"><tspan class="bullet">  - </tspan><tspan class="val">Kannada-first voice AI for farmers.</tspan></text>
+      <text class="line" x="18" y="274.8" xml:space="preserve" style="animation-delay:0.770s"><tspan class="bullet">  - </tspan><tspan class="val">Crop disease detection and market intelligence.</tspan></text>
+      <text class="line" x="18" y="287.6" xml:space="preserve" style="animation-delay:0.815s"><tspan class="proj-title">2. SheSafe</tspan></text>
+      <text class="line" x="18" y="300.4" xml:space="preserve" style="animation-delay:0.860s"><tspan class="bullet">  - </tspan><tspan class="val">Intelligent passive women safety application.</tspan></text>
+      <text class="line" x="18" y="313.2" xml:space="preserve" style="animation-delay:0.905s"><tspan class="bullet">  - </tspan><tspan class="val">Motion-based distress detection.</tspan></text>
+      <text class="line" x="18" y="326.0" xml:space="preserve" style="animation-delay:0.950s"><tspan class="bullet">  - </tspan><tspan class="val">GPS-based emergency alerts.</tspan></text>
+      <text class="line" x="18" y="344.8" xml:space="preserve" style="animation-delay:0.995s"><tspan class="section">[ACHIEVEMENTS]</tspan></text>
+      <text class="line" x="18" y="357.6" xml:space="preserve" style="animation-delay:1.040s"><tspan class="bullet">- </tspan><tspan class="val">First Prize — PACE NIRMAN-25.</tspan></text>
+      <text class="line" x="18" y="370.4" xml:space="preserve" style="animation-delay:1.085s"><tspan class="bullet">- </tspan><tspan class="val">First Prize — Kaushal 2026.</tspan></text>
+      <text class="line" x="18" y="383.2" xml:space="preserve" style="animation-delay:1.130s"><tspan class="bullet">- </tspan><tspan class="val">Runner-up — Krishimanthan Hackathon.</tspan></text>
+      <text class="line" x="18" y="396.0" xml:space="preserve" style="animation-delay:1.175s"><tspan class="bullet">- </tspan><tspan class="val">Second Prize — Eureka Pitching Competition, IIT Bombay NEC 2026.</tspan></text>
+      <text class="line" x="18" y="414.8" xml:space="preserve" style="animation-delay:1.220s"><tspan class="section">[EXPERIENCE]</tspan></text>
+      <text class="line" x="18" y="427.6" xml:space="preserve" style="animation-delay:1.265s"><tspan class="bullet">- </tspan><tspan class="val">Freelance Development.</tspan></text>
+      <text class="line" x="18" y="440.4" xml:space="preserve" style="animation-delay:1.310s"><tspan class="bullet">- </tspan><tspan class="val">Client Website Development.</tspan></text>
+      <text class="line" x="18" y="453.2" xml:space="preserve" style="animation-delay:1.355s"><tspan class="bullet">- </tspan><tspan class="val">Full Stack Application Development.</tspan></text>
+      <text class="line" x="18" y="466.0" xml:space="preserve" style="animation-delay:1.400s"><tspan class="bullet">- </tspan><tspan class="val">AI Integration.</tspan></text>
+    </g>
+    <line x1="1" y1="536" x2="519" y2="536" stroke="#21262d" stroke-width="1"/>
+    <text class="footer-text" x="18" y="552" style="animation-delay:1.44s">status: ready · shell: bash · theme: github-dark</text>
+  </g>
+</svg>
