@@ -1,15 +1,15 @@
 {
   "username": "RIKASH04",
   "source_url": "https://github.com/users/RIKASH04/contributions",
-  "fetched_at": "2026-12-05T07:37:25.368154+00:00",
+  "fetched_at": "2026-12-06T07:24:27.027431+00:00",
   "range": {
-    "start": "2025-11-30",
-    "end": "2026-12-05"
+    "start": "2025-12-07",
+    "end": "2026-12-06"
   },
   "stats": {
     "total_contributions": 101,
     "active_days": 30,
-    "total_days": 371,
+    "total_days": 365,
     "current_streak": 0,
     "longest_streak": 5,
     "best_day": {
@@ -18,50 +18,6 @@
     }
   },
   "weeks": [
-    [
-      {
-        "date": "2025-11-30",
-        "count": 0,
-        "level": 0,
-        "weekday": 0
-      },
-      {
-        "date": "2025-12-01",
-        "count": 0,
-        "level": 0,
-        "weekday": 1
-      },
-      {
-        "date": "2025-12-02",
-        "count": 0,
-        "level": 0,
-        "weekday": 2
-      },
-      {
-        "date": "2025-12-03",
-        "count": 0,
-        "level": 0,
-        "weekday": 3
-      },
-      {
-        "date": "2025-12-04",
-        "count": 0,
-        "level": 0,
-        "weekday": 4
-      },
-      {
-        "date": "2025-12-05",
-        "count": 0,
-        "level": 0,
-        "weekday": 5
-      },
-      {
-        "date": "2025-12-06",
-        "count": 0,
-        "level": 0,
-        "weekday": 6
-      }
-    ],
     [
       {
         "date": "2025-12-07",
@@ -2349,6 +2305,20 @@
         "level": 0,
         "weekday": 6
       }
+    ],
+    [
+      {
+        "date": "2026-12-06",
+        "count": 0,
+        "level": 0,
+        "weekday": 0
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ]
   ]
 }
